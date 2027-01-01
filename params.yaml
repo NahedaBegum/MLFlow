@@ -1,0 +1,13 @@
+
+preprocess:
+  test_size: 0.2
+  random_state: 42
+
+train:
+  algorithm: RandomForestClassifier
+  max_features: 5000
+  ngram_min: 1
+  ngram_max: 2
+  n_estimators: 200
+  max_depth: null
+  random_state: 42
